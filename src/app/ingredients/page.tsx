@@ -52,7 +52,7 @@ const promises = [
   { ar: "بدون نكهات اصطناعية", en: "No Artificial Flavors" },
   { ar: "نباتي 100%", en: "100% Vegan" },
   { ar: "خالي من الغلوتين", en: "Gluten Free" },
-  { ar: "صُنع في فلسطين", en: "Made in Palestine" },
+  { ar: "صُنع في تركيا", en: "Made in Türkiye" },
 ];
 
 export const metadata = {
