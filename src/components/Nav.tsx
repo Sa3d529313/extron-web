@@ -130,17 +130,34 @@ export default function Nav({ forceLight = false, forceDark = false }: { forceLi
                   transition: "filter 400ms cubic-bezier(0.4, 0, 0.2, 1)",
                 }}
               />
-              <Image
-                src="/brand/logo-x.png"
-                alt=""
-                width={458}
-                height={724}
-                priority
-                className="h-full w-auto"
-                style={{
-                  transition: "filter 400ms cubic-bezier(0.4, 0, 0.2, 1)",
-                }}
-              />
+              <span className="relative h-full">
+                <Image
+                  src="/brand/logo-x.png"
+                  alt=""
+                  width={458}
+                  height={724}
+                  priority
+                  className="h-full w-auto"
+                  style={{
+                    transition: "filter 400ms cubic-bezier(0.4, 0, 0.2, 1)",
+                  }}
+                />
+                {/* The T's left arm starts inside the X image (in white). On the white header the
+                    rest of TRON turns black, so this black copy of just that piece fades in on top. */}
+                <Image
+                  src="/brand/logo-x-tarm-black.png"
+                  alt=""
+                  aria-hidden="true"
+                  width={458}
+                  height={724}
+                  priority
+                  className="pointer-events-none absolute inset-0 h-full w-auto"
+                  style={{
+                    opacity: isLight ? 1 : 0,
+                    transition: "opacity 400ms cubic-bezier(0.4, 0, 0.2, 1)",
+                  }}
+                />
+              </span>
               <Image
                 src="/brand/logo-tron.png"
                 alt=""
