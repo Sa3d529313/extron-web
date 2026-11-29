@@ -50,11 +50,11 @@ export default function Footer() {
               className="h-10 w-auto md:h-14"
             />
             <p className="mt-4 max-w-xs text-xs leading-relaxed text-white/50 md:mt-6 md:text-sm">
-              A new Palestinian beverage brand built to compete with the biggest
-              names — clean ingredients, real energy.
+              A Turkish energy drink brand, now in Palestine — clean ingredients,
+              real energy.
             </p>
             <p className="ar mt-2 max-w-xs text-xs text-white/30">
-              علامة فلسطينية جديدة بمكونات نظيفة وطاقة حقيقية.
+              علامة تركية في عالم مشروبات الطاقة، الآن في فلسطين — بمكونات نظيفة وطاقة حقيقية.
             </p>
 
             <div className="mt-5 flex items-center gap-4">
