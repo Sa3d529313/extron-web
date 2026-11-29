@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
-import SellingPoints from "@/components/SellingPoints";
+import SellingPointsSoon from "@/components/SellingPointsSoon";
 
 export const metadata = {
   title: "نقاط البيع — EXTRON",
@@ -27,11 +27,11 @@ export default function SellingPointsPage() {
             وين تلاقي <span className="text-[var(--lime)]">إكسترون؟</span>
           </h1>
           <p className="ar mt-6 max-w-2xl text-base leading-relaxed text-white/60 md:text-lg" dir="rtl">
-            اختر مدينتك وشوف أقرب سوبرماركت، كافيه أو مطعم بيبيع منتجات إكسترون.
+            قريباً بتقدر تختار مدينتك وتشوف أقرب سوبرماركت، كافيه أو مطعم بيبيع منتجات إكسترون.
           </p>
         </div>
 
-        <SellingPoints />
+        <SellingPointsSoon />
       </main>
       <Footer />
     </>
