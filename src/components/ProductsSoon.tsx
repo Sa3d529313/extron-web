@@ -44,11 +44,11 @@ function SoonCard({ item, index }: { item: (typeof SOON)[number]; index: number 
 
         <div className="relative isolate aspect-[4/5] overflow-hidden rounded-[14px] bg-[#0c0d10] ring-1 ring-white/10">
           {/* Blurred pictures — enough to hint at the product, not enough to read it.
-              Two layers: 12px blur, and a ~20% clearer 9.5px one that fades in on hover
+              Two layers: 4px (phone) / 8px blur, and a ~20% clearer one that fades in on hover
               (fading opacity is smooth; animating the blur itself stutters). */}
           {[
-            "blur-[12px]",
-            "soon-fade blur-[9.5px] opacity-0 group-hover:opacity-100",
+            "blur-[4px] md:blur-[8px]",
+            "soon-fade blur-[3px] md:blur-[6.5px] opacity-0 group-hover:opacity-100",
           ].map((layer) => (
             <div key={layer} aria-hidden="true" className={`absolute inset-0 scale-[1.15] ${layer}`}>
               {Array.from({ length: item.images }, (_, i) => (
