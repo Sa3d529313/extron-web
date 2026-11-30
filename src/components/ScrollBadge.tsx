@@ -68,7 +68,7 @@ export default function ScrollBadge() {
       </svg>
       <div ref={markRef} className="scroll-badge-mark" aria-hidden="true">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/brand/logo-x.png" alt="" />
+        <img src="/brand/logo-x-mark.png" alt="" />
       </div>
     </button>
   );

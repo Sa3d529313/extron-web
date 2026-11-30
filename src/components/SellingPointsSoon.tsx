@@ -40,12 +40,11 @@ export default function SellingPointsSoon() {
         {/* Message */}
         <div className="absolute inset-0 z-[1002] grid place-items-center px-6 text-center" dir="rtl">
           <div className="flex max-w-md flex-col items-center">
-            <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-[var(--lime)]/40 bg-black/50 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.3em] text-[var(--lime)] backdrop-blur">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[var(--lime)] opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-[var(--lime)]" />
-              </span>
-              <span dir="ltr">Coming Soon</span>
+            <span
+              className="space mb-6 -rotate-[3deg] bg-[var(--lime)] px-4 py-1.5 text-xs font-bold uppercase tracking-[0.3em] text-black shadow-[0_10px_30px_rgba(0,0,0,0.45)]"
+              dir="ltr"
+            >
+              Coming Soon
             </span>
             <h2 className="readex text-6xl leading-none text-white md:text-8xl">
               قريباً
