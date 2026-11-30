@@ -2,6 +2,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Image from "@/components/Img";
 import { products } from "@/data/products";
+import ProductsSoon from "@/components/ProductsSoon";
 
 export const metadata = {
   title: "المنتجات — EXTRON",
@@ -11,7 +12,7 @@ export default function ProductsPage() {
   return (
     <>
       <Nav />
-      <main className="min-h-screen bg-white pt-28 pb-20">
+      <main className="min-h-screen bg-white pt-28">
         <style>{`
           .product-card { --card-glow: #000; }
           .product-card:hover { box-shadow: 0 20px 60px color-mix(in srgb, var(--card-glow) 25%, transparent), 0 0 0 2px color-mix(in srgb, var(--card-glow) 50%, transparent) !important; }
@@ -71,7 +72,9 @@ export default function ProductsPage() {
               </a>
             ))}
           </div>
+
         </div>
+        <ProductsSoon />
       </main>
       <Footer />
     </>
